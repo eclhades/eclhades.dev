@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Edgar Cardenas Lara - Professional Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Montserrat', sans-serif;
+    background-color: #1a1a1a;
+    color: #ffffff;
+    overflow-y: scroll;
+}
+
+.container {
+    text-align: center;
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+/* ---------- NAV (mobile friendly scrollable pills) ---------- */
+nav {
+    margin: 0 auto 20px;
+    max-width: 900px;
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    padding: 10px 12px;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+}
+nav::-webkit-scrollbar { display: none; }
+
+nav a {
+    flex: 0 0 auto;
+    padding: 10px 14px;
+    border-radius: 999px;
+    border: 1px solid rgba(255,255,255,0.12);
+    background: rgba(0,0,0,0.15);
+    margin: 0;
+    color: #d3d3d3;
+    text-decoration: none;
+    font-size: 1.05em;
+    cursor: pointer;
+    transition: transform 0.15s ease, background 0.15s ease;
+}
+
+nav a:hover {
+    color: #ffffff;
+    background: rgba(255,255,255,0.08);
+    transform: translateY(-1px);
+}
+
+nav a.active-link {
+    color: #ffffff;
+    border-color: rgba(255,255,255,0.25);
+    background: rgba(255,255,255,0.10);
+}
+
+/* ---------- TEXT ---------- */
+h1 {
+    font-size: 3em;
+    margin-bottom: 0.5em;
+    color: #a9a9a9;
+}
+
+p {
+    font-size: 1.5em;
+    margin-bottom: 1em;
+    color: #d3d3d3;
+}
+
+.contact-info {
+    font-size: 1.2em;
+}
+
+a {
+    color: #d3d3d3;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* ---------- SECTIONS ---------- */
+.content {
+    display: none;
+    animation: fadeIn 0.6s ease-in-out;
+}
+
+.content.active {
+    display: block;
+}
+
+.experience, .skills, .education, .service, .leadership {
+    text-align: left;
+    margin: 0 auto;
+    max-width: 800px;
+    padding: 20px;
+    background-color: #2a2a2a;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+li {
+    margin-bottom: 10px;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+/* ---------- ANIMATED BACKGROUND ---------- */
+.background {
+    position: fixed;
+    inset: 0;
+    background: linear-gradient(135deg, #2c2c2c, #3a3a3a, #4f4f4f, #666666, #7c7c7c);
+    background-size: 300% 300%;
+    z-index: -1;
+    clip-path: polygon(0 0, 100% 0, 100% 30%, 0% 70%);
+    animation: backgroundMove 12s ease-in-out infinite;
+}
+
+@keyframes backgroundMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+</style>
+</head>
+
+<body>
+<div class="background"></div>
+
+<div class="container">
+<nav>
+<a onclick="showSection('home')">Home</a>
+<a onclick="showSection('about')">About Me</a>
+<a onclick="showSection('experience')">Experience</a>
+<a onclick="showSection('skills')">Skills</a>
+<a onclick="showSection('education')">Education</a>
+<a onclick="showSection('service')">Service</a>
+<a onclick="showSection('leadership')">Leadership</a>
+<a onclick="showSection('contact')">Contact</a>
+</nav>
+
+<div id="home" class="content active">
+<h1>Edgar Cardenas Lara</h1>
+<p>Welcome to my professional portfolio. Here, you will find information about my background, experience, and skills.</p>
+</div>
+
+<div id="about" class="content">
+<h1>About Me</h1>
+<p>Hello! I'm Edgar Cardenas Lara, a dedicated student with high hopes and big goals. With experience in customer service and project management, I am committed to delivering exceptional results. In my free time, I enjoy working on my car and reading classic books.</p>
+</div>
+
+<div id="experience" class="content">
+<h1>Experience</h1>
+<div class="experience">
+<h2>Engineering Intern at Pratt & Whitney</h2>
+<p><strong>Location:</strong> West Palm Beach, FL</p>
+<p><strong>Supervisor:</strong> Counos Michael</p>
+<p><strong>Duration:</strong> Summer 2023</p>
+<ul>
+<li>Processed breakdown and build-up process of the F-135 engine using various programs.</li>
+<li>Reviewed blueprints to find accurate sizes for clean line efficiency.</li>
+<li>Shared and discussed ideas with supervisors and co-workers.</li>
+<li>Networked with professionals across the engineering industry.</li>
+</ul>
+
+<h2>Pizza Worker at Mama Mia Pizzeria</h2>
+<p><strong>Location:</strong> Lake Worth, FL</p>
+<p><strong>Supervisor:</strong> Tyrah Baker</p>
+<p><strong>Duration:</strong> Summer 2022</p>
+<ul>
+<li>Served as an oven operator, cooking pizza and handling orders simultaneously.</li>
+<li>Interacted with customers to ensure maximum satisfaction.</li>
+</ul>
+
+<h2>F&B employee at The Breakers</h2>
+<p><strong>Location:</strong> Palm Beach, FL</p>
+<p><strong>Supervisor:</strong> Marcus Rivera</p>
+<p><strong>Duration:</strong> Spring 2024 - present</p>
+<ul>
+<li>Served as a barista at an ornate café and emporium serving artisanal coffee as well as other food options.</li>
+</ul>
+</div>
+</div>
+
+<div id="skills" class="content">
+<h1>Skills</h1>
+<div class="skills">
+<ul>
+<li>Autodesk</li>
+<li>App Development</li>
+<li>Website Development</li>
+<li>Problem Solving</li>
+<li>Teamwork</li>
+<li>Spanish</li>
+<li>Customer Service</li>
+</ul>
+</div>
+</div>
+
+<div id="education" class="content">
+<h1>Education</h1>
+<div class="education">
+<h2>Forest Hill Community High School</h2>
+<p><strong>Location:</strong> West Palm Beach, FL</p>
+<ul>
+<li>GPA: 3.6/4.0 (unweighted) | 4.4 (weighted)</li>
+<li>Class Rank: 44/523</li>
+<li>AICE Classes: American History, European History, Digital Media, Spanish Language and Culture, General Papers, English Language</li>
+<li>Dual Enrollment at Palm Beach State College</li>
+</ul>
+</div>
+</div>
+
+<div id="service" class="content">
+<h1>Service</h1>
+<div class="service">
+<h2>Forest Hill Community High School Girls’ Soccer Team</h2>
+<p><strong>Role:</strong> Ball Boy</p>
+<p><strong>Supervisor:</strong> Nihara Seeden</p>
+<p><strong>Duration:</strong> Fall 2021, 2022, 2023</p>
+
+<h2>Forest Hill Community High School Football Team</h2>
+<p><strong>Role:</strong> Concession Stand Worker</p>
+<p><strong>Supervisor:</strong> Nihara Seeden</p>
+<p><strong>Duration:</strong> Fall 2022</p>
+</div>
+</div>
+
+<div id="leadership" class="content">
+<h1>Leadership/Involvement</h1>
+<div class="leadership">
+<h2>SECME Engineering Club</h2>
+<p><strong>Duration:</strong> Fall year - present</p>
+<ul>
+<li>Worked with a team to create various competition items.</li>
+<li>Used AutoCAD to develop blueprints for water rockets and mousetrap cars.</li>
+</ul>
+
+<h2>Forest Hill Wrestling Team</h2>
+<ul>
+<li>Dedicated to self-improvement in mental and physical aspects.</li>
+<li>Developed self-discipline through consistent practice and training.</li>
+</ul>
+</div>
+</div>
+
+<div id="contact" class="content">
+<h1>Contact Me</h1>
+<div class="contact-info">
+<p>Phone: <a href="tel:5612294429">561-229-4429</a></p>
+<p>Email: <a href="mailto:eclhades@gmail.com">eclhades@gmail.com</a></p>
+</div>
+</div>
+
+</div>
+
+<script>
+function showSection(sectionId, pushHash = true) {
+    document.querySelectorAll('.content').forEach(section => {
+        section.classList.remove('active');
+    });
+
+    const activeSection = document.getElementById(sectionId) || document.getElementById('home');
+    activeSection.classList.add('active');
+
+    // highlight active nav
+    document.querySelectorAll('nav a').forEach(a => a.classList.remove('active-link'));
+    const link = document.querySelector(`nav a[onclick*="${activeSection.id}"]`);
+    if (link) link.classList.add('active-link');
+
+    // animation reset
+    activeSection.style.animation = 'none';
+    activeSection.offsetHeight;
+    activeSection.style.animation = null;
+
+    if (pushHash) {
+        history.replaceState(null, '', `#${activeSection.id}`);
+    }
+}
+
+// load correct section from URL
+window.addEventListener('DOMContentLoaded', () => {
+    const hash = (location.hash || '').replace('#', '');
+    showSection(hash || 'home', false);
+});
+
+// back/forward buttons
+window.addEventListener('hashchange', () => {
+    const hash = (location.hash || '').replace('#', '');
+    showSection(hash || 'home', false);
+});
+</script>
+
+</body>
+</html>
